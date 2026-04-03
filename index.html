@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Symptom Neglect Detector</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🧠 AI Symptom Neglect Detector</h1>
+
+<div class="nav">
+  <button onclick="showPage('home')">Home</button>
+  <button onclick="showPage('history')">History</button>
+  <button onclick="showPage('analysis')">Analyze</button>
+</div>
+
+    <div class="card">
+      <h2>Add Symptom</h2>
+      <input id="symptom" placeholder="Enter symptom (e.g., headache)" />
+      <input id="severity" type="number" min="1" max="5" placeholder="Severity (1-5)" />
+      <button onclick="addSymptom()">Add Entry</button>
+    </div>
+
+    <div class="card">
+      <h2>📋 History</h2>
+      <ul id="history"></ul>
+    </div>
+
+    <div class="card center">
+      <button class="analyze-btn" onclick="analyze()">🔍 Analyze My Health</button>
+    </div>
+
+    <div id="loading" class="loading hidden">
+      <p>Analyzing your history...</p>
+      <p>Detecting patterns...</p>
+      <p>Generating insights...</p>
+    </div>
+
+    <div id="result" class="card result"></div>
+
+    <p class="disclaimer">
+      ⚠️ This is not medical advice. Please consult a doctor for serious concerns.
+    </p>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
