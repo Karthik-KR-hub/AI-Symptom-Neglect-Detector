@@ -76,4 +76,4 @@ To promote **preventive healthcare** by helping users recognize ignored symptom 
 
 ## 👨‍💻 Author
 
-Your Name
+Karthik K r
